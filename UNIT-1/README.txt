@@ -1,1 +1,0 @@
-This folder contains an illustrative sample output preview image. It is not a screenshot from a live PostgreSQL session. After running the corresponding SQL script, add your genuine pgAdmin/psql screenshots here for final submission.
